@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "main": "23e262a064b935124a8fe1fe3eed070e1752be9d",
+  "pr85": {
+    "head": "83b35a8bf383325e71848f95fbbe7a197c1f9c54",
+    "merged": true,
+    "merge": "23e262a064b935124a8fe1fe3eed070e1752be9d",
+    "mergedAt": "2026-11-29T08:33:20Z",
+    "approval": [
+      {
+        "state": "APPROVED",
+        "commit": "83b35a8bf383325e71848f95fbbe7a197c1f9c54",
+        "url": "https://github.com/NguyenTienMinh2510/clubflow/pull/85#pullrequestreview-6102069747"
+      }
+    ],
+    "statusCount": 0,
+    "checkRuns": 0,
+    "mergeMethod": "Create a merge commit",
+    "remoteBranch": "git ls-remote returned no matching remote head after deletion"
+  },
+  "pr84": {
+    "head": "8e7593d5c70b669f7e5e22e425d594f58eaf2005",
+    "state": "open",
+    "approval": "https://github.com/NguyenTienMinh2510/clubflow/pull/84#pullrequestreview-6101988420",
+    "runtimeX1": "Complete; issue48 open pending author evidence merge"
+  },
+  "pendingSonReviews": 0,
+  "unresolvedThreads": [],
+  "assignedIssues": [
+    {
+      "number": 59,
+      "state": "open"
+    },
+    {
+      "number": 49,
+      "state": "closed"
+    },
+    {
+      "number": 39,
+      "state": "closed"
+    },
+    {
+      "number": 38,
+      "state": "closed"
+    },
+    {
+      "number": 37,
+      "state": "closed"
+    },
+    {
+      "number": 36,
+      "state": "closed"
+    },
+    {
+      "number": 35,
+      "state": "closed"
+    },
+    {
+      "number": 34,
+      "state": "closed"
+    },
+    {
+      "number": 24,
+      "state": "closed"
+    },
+    {
+      "number": 15,
+      "state": "closed"
+    },
+    {
+      "number": 14,
+      "state": "closed"
+    },
+    {
+      "number": 13,
+      "state": "closed"
+    },
+    {
+      "number": 12,
+      "state": "closed"
+    },
+    {
+      "number": 5,
+      "state": "closed"
+    },
+    {
+      "number": 2,
+      "state": "closed"
+    }
+  ],
+  "newAssignedPA3Issues": [],
+  "sourceIdentityToTestedMain282a479": {
+    "client": true,
+    "mock": true,
+    "tools": true,
+    "docs/api": true
+  },
+  "regression": "No new runtime test: all compared trees byte-identical to previously tested actual main; #83 only changes documentation including endpoint-table formatting.",
+  "submissionDraft": {
+    "pr": 83,
+    "head": "87202cd2f041e1a1ef9d87e0e1c3eaed438bab72",
+    "draft": true,
+    "aggregation": {
+      "brief.md-29": true,
+      "AI-LOG.md-29": true,
+      "brief.md-30": false,
+      "AI-LOG.md-30": false
+    },
+    "score": "All nine claims and total remain blank/pending",
+    "zip": "No final PA3 ZIP/manifest/receipt available in repository or workspace; historical draft ZIP comment is not final submission evidence",
+    "submitted": "UNCONFIRMED; #51 open, #83 Draft",
+    "minhHandoff": "https://github.com/NguyenTienMinh2510/clubflow/pull/85#issuecomment-7253123464"
+  },
+  "prep59": {
+    "state": "open",
+    "ready": false,
+    "completed": "Read actual issue and checked submission prerequisite only; no preparation acceptance deliverables or implementation claimed",
+    "due": "2026-12-01 22:00 UTC+7"
+  },
+  "administrativeRecords": "Prompt/AI-LOG31 and this evidence are committed on Son-owned handoff branch for Minh to incorporate through existing #83 review workflow, without a new documentation PR or edits to another member PR.",
+  "limits": [
+    "Projects missing read:project; current branch rules API403 due private plan, main unprotected. Other-person exact-head approval honored.",
+    "Classroom submission/receipt, Facebook and external chat are inaccessible. No confirmed submission or finished final archive claimed.",
+    "Connected app previously cannot access repository; authenticated gh CLI uses existing Git credential only in process memory."
+  ],
+  "provenance": {
+    "issueAndPrRecords": 85,
+    "prs": 32,
+    "allIssueAndPrPagesComplete": true,
+    "recentComments": 5,
+    "allThreadPagesComplete": true
+  }
+}
