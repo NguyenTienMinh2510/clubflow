@@ -29,7 +29,7 @@ Mỗi mốc có rubric, kế hoạch và danh sách task trong `docs/pa<N>/`. Ru
 
 | Mốc | Nội dung | Hạn | Trạng thái | Ở đâu trong repo |
 |---|---|---|---|---|
-| PA#1 | Đề xuất sản phẩm (đề ClubFlow do nhóm khác thắng bình chọn) | — | Xong | `docs/pa1/` (3 màn hình gốc của brief) |
+| PA#1 | Đề xuất sản phẩm (đề ClubFlow do nhóm khác thắng bình chọn) | — | Xong | Đã xoá khỏi `main`; 3 màn hình gốc nằm trong brief ClubFlow (`docs/clubflow/`) |
 | PA#2 | Prototype tĩnh responsive: 3 màn của Executive | 09/11/2026 | Đã nộp (`bc789d6`) | Đã xoá khỏi `main`; xem lại bằng `git show bc789d6:<file>` |
 | **PA#3** | **Front end React cho cả luồng C1–C11, 3 vai; contract API + mock** | **30/11/2026, 22:00** | **Đang làm** | `client/`, `docs/api/`, `mock/`, `FRONTEND.md`, `docs/pa3/` |
 | PA#4 | Server Express thay mock, cùng contract | — | Chưa giao | |
@@ -55,7 +55,6 @@ Kế hoạch, timeline và task của PA#3: **`docs/pa3/PA3-meeting-prep.md`**.
 ├── docs/
 │   ├── api/                contract API: README.md + 01-auth.md, 02-…
 │   ├── clubflow/           brief ClubFlow (bản mới nhất)
-│   ├── pa1/                3 màn hình gốc của brief
 │   └── pa3/                rubric PA#3, kế hoạch + task
 ├── tools/contract-check.mjs   tool thầy dùng chấm contract (kèm README)
 ├── brief/pa<N>/            prompt của từng người theo mốc

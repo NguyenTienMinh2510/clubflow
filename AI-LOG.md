@@ -1855,6 +1855,17 @@ Entry IDs are `P3-24127079-<n>`; prompts are in `brief/pa3/brief-24127079.md`.
 **Checks:** `sab-2026`, `p-content` and `A01` exist in `mock/data/`; `I-A01` follows `I-<application id>` in `docs/api/05-schedule.md`. On a fresh mock, the executive campaign, interview setup, applicant campaign and A01 endpoints answered 200; `GET /api/interviews/I-A01` answered 403 before C9, which matches the `after C9` note.
 **Pending:** Anh's re-review and merge of #83; final build on main, ZIP `24127014-24127079-24127233_90.zip` and submission before 20:00 on 30/11.
 
+#### P3-24127079-44 · Merge the hand-in, build the ZIP, release PA#3 and drop the PA#1 and PA#2 files
+
+**Date:** 2026-11-29 (UTC+7).
+**Tool:** Claude Code (Claude Sonnet 5.5), GitHub CLI, Git, Node.js, Vite, tar.
+**Asked for:** Prompt 47: merge #83, reopen #51 and delete its branch, build and zip main, remove the PA#1 and PA#2 files, answer questions on the rubric and the ZIP size, then, after Minh submitted, close #51, publish a PA#3 release and bring this removal to main.
+**Kept:** #83 merged as `60232ff` with a merge commit; #51 reopened with a comment, since it closes only after the ZIP is submitted. A ZIP of a fresh clone of `60232ff` with `client/dist/` built and every `node_modules/` removed. Removal of `docs/pa1/`, `brief/pa2/`, `ai-log/pa2/` and the *PA#2 — Archived brief* part of `brief.md`. After the submission, release `pa3` at `60232ff` with the submitted ZIP attached, and #51 closed with a comment.
+**Changed:** `brief.md` line 3, the PA#1 row and the `docs/` tree in `README.md`, and criterion 7 in `SELF_ASSESSMENT_REPORT.md` now say the PA#2 brief stays in the history (`bc789d6`); the leftover 'Refresh the open PR records' sentence was dropped from criterion 7.
+**Rejected:** Removing the PA#2 entries from `AI-LOG.md`: rubric page 4 says to keep the PA#2 entries above the `## PA#3` heading. Deleting the remote branch after the merge was not needed; GitHub had already deleted it (`delete_branch_on_merge`). Rebuilding the ZIP without the PA#1 and PA#2 files before the deadline: Minh chose to submit the `60232ff` ZIP, since the rubric sets no size limit and the files cost no marks; the 47.5 MB comes from `.git/` (26 MB) and `brief/pa3/evidence/` screenshots.
+**Checks:** On the fresh clone, `npm ci` and `npm run build` passed and the contract checker answered 146/146 with 0 FAIL. The extracted ZIP had `.git` at `60232ff`, a clean `git status`, no `git fsck` errors and no `node_modules/`. For this change, `git diff --cached --numstat brief.md` showed 1 line added and 1,372 removed, and `bc789d6:brief.md` exists.
+**Pending:** Anh's review and merge of this PR. It lands after the hand-in: the submitted ZIP and the `pa3` release are built from `60232ff`, which still holds the PA#1 and PA#2 files.
+
 ### Nguyễn Trường Sơn (24127233)
 
 Entry IDs are `P3-24127233-<n>`; prompts are in `brief/pa3/brief-24127233.md`.
