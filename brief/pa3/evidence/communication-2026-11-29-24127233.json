@@ -1,0 +1,85 @@
+{
+  "checkpoint": "2026-11-29T22:10:00+07:00",
+  "authenticatedLogin": "TruongSn",
+  "scope": {
+    "issuesAndPRs": 86,
+    "PRs": 33,
+    "issueComments": 154,
+    "inlineComments": 3,
+    "issueEvents": 1021,
+    "notifications": {
+      "clubflow": 49,
+      "read": 26,
+      "unread": 23,
+      "markedRead": false
+    },
+    "threads": "all 33 PRs; complete pagination",
+    "discussions": "disabled; empty"
+  },
+  "requestedReview": {
+    "head": "0c16da07a7e4650328ed34af634317a03d5b6b6d",
+    "state": "APPROVED",
+    "url": "https://github.com/NguyenTienMinh2510/clubflow/pull/86#pullrequestreview-6103499677",
+    "submittedAt": "2026-11-29T15:21:02Z",
+    "paths": 21,
+    "mergeBase": "02ae7d697be5b7a2f55b3d465411b14c87d0c1d5",
+    "recordPrefixesPreserved": true,
+    "authoredUTF8": true,
+    "rawEvidenceExceptions": [
+      "PDF diagnostic replacement bytes",
+      "four raw HTML line-12 trailing whitespace notices"
+    ],
+    "newRuntimeTests": false
+  },
+  "aggregates": [
+    {
+      "n": 30,
+      "p": "brief/pa3/brief-24127233.md",
+      "nonempty": 5899,
+      "completeBodyPresent": true
+    },
+    {
+      "n": 30,
+      "p": "ai-log/pa3/AI-LOG-24127233.md",
+      "nonempty": 4961,
+      "completeBodyPresent": true
+    },
+    {
+      "n": 31,
+      "p": "brief/pa3/brief-24127233.md",
+      "nonempty": 4835,
+      "completeBodyPresent": false
+    },
+    {
+      "n": 31,
+      "p": "ai-log/pa3/AI-LOG-24127233.md",
+      "nonempty": 3686,
+      "completeBodyPresent": false
+    }
+  ],
+  "merged": {
+    "pr84": "02ae7d697be5b7a2f55b3d465411b14c87d0c1d5",
+    "pr83": "60232ffea215644843d6f31a27dcea9518231570"
+  },
+  "pending": {
+    "sonReview": "completed #86",
+    "sonCoding": "none found",
+    "sonRecords": "31 and 32 need reviewed aggregate incorporation",
+    "author": "Anh merges #86",
+    "coordinator": "Minh aggregates records, final-main build, ZIP verification and submission",
+    "submission": "unconfirmed; #51 open; no receipt",
+    "issue59": "not started; after PA3 submission"
+  },
+  "untouchedThread": {
+    "PR": 71,
+    "resolved": false,
+    "outdated": true,
+    "requiresSon": false,
+    "fixApproved": "https://github.com/NguyenTienMinh2510/clubflow/pull/71#pullrequestreview-6060568023"
+  },
+  "limits": [
+    "No Classroom/Facebook/external-chat or submission-receipt access",
+    "GitHub Projects token scope unavailable",
+    "No new source audit, runtime test, build or validator run"
+  ]
+}
